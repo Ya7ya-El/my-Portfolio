@@ -1,0 +1,47 @@
+body{
+    background-color: cornflowerblue;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.image{
+    border-radius: 100%;
+    border-style: dashed;
+    border: 5px solid black;
+    object-fit: cover;
+}
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 500px;
+    text-align: center; 
+}
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #f0f4f8; 
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+li:hover {
+    transform: translateY(-3px); 
+    background: #d1e3f8;
+}
+.badge {
+    background: #3498db;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    margin: 5px;
+    display: inline-block;
+}
